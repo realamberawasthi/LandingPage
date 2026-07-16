@@ -1,0 +1,610 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Trabook - Travel Agency Landing Page</title>
+    
+    <!-- Meta tags for SEO -->
+    <meta name="description" content="Book your exciting journey with Trabook. A team of experienced tourism professionals providing the best advice and exclusive deals for your dream destinations." />
+    <meta name="keywords" content="travel agency, trabook, vacation planner, exclusive deals, travel booking, trip advisor" />
+    
+    <!-- Favicon -->
+    <link rel="shortcut icon" href="assets/Vector.png" type="image/x-icon" />
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Volkhov:ital,wght@0,400;0,700;1,400&family=Poppins:wght@300;400;500;600;700&family=Roboto:wght@400;500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+    
+    <!-- Local Stylesheet -->
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- HEADER & NAVIGATION -->
+    <header class="header">
+      <div class="nav-container">
+        <nav class="navbar" id="navbar">
+          <div class="logo">
+            <span class="logo-text">Trabook</span>
+            <img class="logo-icon" src="assets/Vector.png" alt="Trabook Logo Icon" />
+          </div>
+          <input type="checkbox" id="nav-toggle" class="nav-toggle-checkbox" />
+          <label for="nav-toggle" class="menu-toggle" aria-label="Toggle Menu">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+          </label>
+          <ul class="nav-menu" id="nav-menu">
+            <li class="nav-item"><a href="#" class="nav-link active">Home</a></li>
+            <li class="nav-item"><a href="#" class="nav-link">About</a></li>
+            <li class="nav-item"><a href="#" class="nav-link">Destination</a></li>
+            <li class="nav-item"><a href="#" class="nav-link">Tour</a></li>
+            <li class="nav-item"><a href="#" class="nav-link">Blog</a></li>
+          </ul>
+          <div class="nav-actions" id="nav-actions">
+            <a href="#" class="btn-login">Login</a>
+            <a href="#" class="btn-signup">Sign up</a>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- HERO & BOOKING SECTION -->
+      <section class="hero-section">
+        <div class="hero-container">
+          <div class="hero-content">
+            <h1 class="hero-title">
+              Get Started your exciting <span class="highlight">journey</span> with us.
+            </h1>
+            <p class="hero-text">
+              A Team of experienced tourism professionals will provide you with the best advice and tips for your desire place.
+            </p>
+            <a href="#" class="btn-discover">Discover Now</a>
+          </div>
+          <div class="hero-image-wrapper">
+            <img class="hero-bg-shapes" src="images/Background-main.png" alt="Decorative background shape" />
+            <img class="hero-image" src="images/Main.png" alt="Happy tourist with backpack" />
+          </div>
+        </div>
+
+        <!-- Floating Search Card -->
+        <div class="booking-card-container">
+          <div class="booking-card" id="booking-card">
+            <div class="booking-column">
+              <div class="booking-header">
+                <span class="booking-title">Location</span>
+                <svg class="arrow-icon" xmlns="http://www.w3.org/2000/svg" width="10" height="6" viewBox="0 0 10 6" fill="none">
+                  <path d="M1 1L5 5L9 1" stroke="#FA7436" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </div>
+              <p class="booking-subtitle">Where are you going</p>
+            </div>
+            <div class="booking-divider"></div>
+            <div class="booking-column">
+              <div class="booking-header">
+                <span class="booking-title">Date</span>
+                <svg class="arrow-icon" xmlns="http://www.w3.org/2000/svg" width="10" height="6" viewBox="0 0 10 6" fill="none">
+                  <path d="M1 1L5 5L9 1" stroke="#FA7436" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </div>
+              <p class="booking-subtitle">When you will go</p>
+            </div>
+            <div class="booking-divider"></div>
+            <div class="booking-column">
+              <div class="booking-header">
+                <span class="booking-title">Guest</span>
+                <svg class="arrow-icon" xmlns="http://www.w3.org/2000/svg" width="10" height="6" viewBox="0 0 10 6" fill="none">
+                  <path d="M1 1L5 5L9 1" stroke="#FA7436" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </div>
+              <p class="booking-subtitle">Number of guest</p>
+            </div>
+            <button class="btn-explore">Explore Now</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- SERVICES SECTION -->
+      <section class="services-section">
+        <div class="services-container">
+          <div class="services-header">
+            <div class="services-title-wrapper">
+              <h2 class="section-title">Things you need <span class="highlight">to do</span></h2>
+              <p class="section-subtitle">
+                We ensure that you'll embark on a perfectly planned, safe vacation at a price you can afford.
+              </p>
+            </div>
+            <div class="services-decor">
+              <img src="assets/Things-icon.png" alt="Decorative airplane path icon" />
+            </div>
+          </div>
+          <div class="services-grid">
+            <div class="service-card">
+              <div class="service-icon-wrapper">
+                <img src="assets/Things-icon-1.png" alt="Sign up icon" />
+              </div>
+              <h3 class="service-card-title">Sign up</h3>
+              <p class="service-card-text">
+                Completes all the work associated with planning and processing
+              </p>
+            </div>
+            <div class="service-card">
+              <div class="service-icon-wrapper">
+                <img src="assets/Things-icon-2.png" alt="Worth of money icon" />
+              </div>
+              <h3 class="service-card-title">Worth of money</h3>
+              <p class="service-card-text">
+                After successful access then book from exclusive deals & pricing
+              </p>
+            </div>
+            <div class="service-card">
+              <div class="service-icon-wrapper">
+                <img src="assets/Things-icon-3.png" alt="Exciting travel icon" />
+              </div>
+              <h3 class="service-card-title">Exciting travel</h3>
+              <p class="service-card-text">
+                Start and explore a wide range of exciting travel experience
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- EXCLUSIVE DEALS SECTION -->
+      <section class="deals-section">
+        <div class="deals-container">
+          <div class="deals-header">
+            <h2 class="section-title">Exclusive <span class="highlight">deals & discounts</span></h2>
+            <p class="section-subtitle">
+              Discover our fantastic early booking discounts & start planning your journey
+            </p>
+          </div>
+          
+          <div class="deals-grid">
+            <!-- Card 1: Madrid -->
+            <div class="deal-card">
+              <div class="deal-img-wrapper">
+                <img src="images/Deals-card-1.png" alt="Madrid, Spain cityscape" />
+              </div>
+              <div class="deal-content">
+                <div class="deal-meta">
+                  <h3 class="deal-name">Madrid</h3>
+                  <div class="deal-rating">
+                    <svg class="star-icon" xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 16 15" fill="none">
+                      <path d="M8 0L9.79611 5.52786H15.6085L10.9062 8.94427L12.7023 14.4721L8 11.0557L3.29772 14.4721L5.09383 8.94427L0.391548 5.52786H6.20389L8 0Z" fill="#FFC107"/>
+                    </svg>
+                    <span>4.8</span>
+                  </div>
+                </div>
+                <div class="deal-details">
+                  <div class="deal-location">
+                    <svg class="loc-icon" xmlns="http://www.w3.org/2000/svg" width="14" height="18" viewBox="0 0 14 18" fill="none">
+                      <path d="M7 0C3.13 0 0 3.13 0 7C0 12.25 7 18 7 18C7 18 14 12.25 14 7C14 3.13 10.87 0 7 0ZM7 9.5C5.62 9.5 4.5 8.38 4.5 7C4.5 5.62 5.62 4.5 7 4.5C8.38 4.5 9.5 5.62 9.5 7C9.5 8.38 8.38 9.5 7 9.5Z" fill="#666666"/>
+                    </svg>
+                    <span>Spain</span>
+                  </div>
+                  <div class="deal-prices">
+                    <span class="price-original">$950</span>
+                    <span class="price-discount">$850</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Card 2: Firenze -->
+            <div class="deal-card">
+              <div class="deal-img-wrapper">
+                <img src="images/Deals-card-2.png" alt="Firenze, Italy canal view" />
+              </div>
+              <div class="deal-content">
+                <div class="deal-meta">
+                  <h3 class="deal-name">Firenze</h3>
+                  <div class="deal-rating">
+                    <svg class="star-icon" xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 16 15" fill="none">
+                      <path d="M8 0L9.79611 5.52786H15.6085L10.9062 8.94427L12.7023 14.4721L8 11.0557L3.29772 14.4721L5.09383 8.94427L0.391548 5.52786H6.20389L8 0Z" fill="#FFC107"/>
+                    </svg>
+                    <span>4.5</span>
+                  </div>
+                </div>
+                <div class="deal-details">
+                  <div class="deal-location">
+                    <svg class="loc-icon" xmlns="http://www.w3.org/2000/svg" width="14" height="18" viewBox="0 0 14 18" fill="none">
+                      <path d="M7 0C3.13 0 0 3.13 0 7C0 12.25 7 18 7 18C7 18 14 12.25 14 7C14 3.13 10.87 0 7 0ZM7 9.5C5.62 9.5 4.5 8.38 4.5 7C4.5 5.62 5.62 4.5 7 4.5C8.38 4.5 9.5 5.62 9.5 7C9.5 8.38 8.38 9.5 7 9.5Z" fill="#666666"/>
+                    </svg>
+                    <span>Italy</span>
+                  </div>
+                  <div class="deal-prices">
+                    <span class="price-original">$850</span>
+                    <span class="price-discount">$750</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Card 3: Paris -->
+            <div class="deal-card">
+              <div class="deal-img-wrapper">
+                <img src="images/Deals-card-3.png" alt="Eiffel Tower in Paris, France" />
+              </div>
+              <div class="deal-content">
+                <div class="deal-meta">
+                  <h3 class="deal-name">Paris</h3>
+                  <div class="deal-rating">
+                    <svg class="star-icon" xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 16 15" fill="none">
+                      <path d="M8 0L9.79611 5.52786H15.6085L10.9062 8.94427L12.7023 14.4721L8 11.0557L3.29772 14.4721L5.09383 8.94427L0.391548 5.52786H6.20389L8 0Z" fill="#FFC107"/>
+                    </svg>
+                    <span>4.4</span>
+                  </div>
+                </div>
+                <div class="deal-details">
+                  <div class="deal-location">
+                    <svg class="loc-icon" xmlns="http://www.w3.org/2000/svg" width="14" height="18" viewBox="0 0 14 18" fill="none">
+                      <path d="M7 0C3.13 0 0 3.13 0 7C0 12.25 7 18 7 18C7 18 14 12.25 14 7C14 3.13 10.87 0 7 0ZM7 9.5C5.62 9.5 4.5 8.38 4.5 7C4.5 5.62 5.62 4.5 7 4.5C8.38 4.5 9.5 5.62 9.5 7C9.5 8.38 8.38 9.5 7 9.5Z" fill="#666666"/>
+                    </svg>
+                    <span>France</span>
+                  </div>
+                  <div class="deal-prices">
+                    <span class="price-original">$950</span>
+                    <span class="price-discount">$850</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Card 4: London -->
+            <div class="deal-card">
+              <div class="deal-img-wrapper">
+                <img src="images/Deals-card-4.png" alt="Big Ben in London, United Kingdom" />
+              </div>
+              <div class="deal-content">
+                <div class="deal-meta">
+                  <h3 class="deal-name">London</h3>
+                  <div class="deal-rating">
+                    <svg class="star-icon" xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 16 15" fill="none">
+                      <path d="M8 0L9.79611 5.52786H15.6085L10.9062 8.94427L12.7023 14.4721L8 11.0557L3.29772 14.4721L5.09383 8.94427L0.391548 5.52786H6.20389L8 0Z" fill="#FFC107"/>
+                    </svg>
+                    <span>4.8</span>
+                  </div>
+                </div>
+                <div class="deal-details">
+                  <div class="deal-location">
+                    <svg class="loc-icon" xmlns="http://www.w3.org/2000/svg" width="14" height="18" viewBox="0 0 14 18" fill="none">
+                      <path d="M7 0C3.13 0 0 3.13 0 7C0 12.25 7 18 7 18C7 18 14 12.25 14 7C14 3.13 10.87 0 7 0ZM7 9.5C5.62 9.5 4.5 8.38 4.5 7C4.5 5.62 5.62 4.5 7 4.5C8.38 4.5 9.5 5.62 9.5 7C9.5 8.38 8.38 9.5 7 9.5Z" fill="#666666"/>
+                    </svg>
+                    <span>UK</span>
+                  </div>
+                  <div class="deal-prices">
+                    <span class="price-original">$900</span>
+                    <span class="price-discount">$800</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Slider Navigation controls -->
+          <div class="slider-controls">
+            <button class="btn-control prev" aria-label="Previous Deal">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="19" y1="12" x2="5" y2="12"></line>
+                <polyline points="12 19 5 12 12 5"></polyline>
+              </svg>
+            </button>
+            <button class="btn-control next active" aria-label="Next Deal">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- VACATION PLAN SECTION -->
+      <section class="vacation-section">
+        <div class="vacation-container">
+          <div class="vacation-header">
+            <div class="vacation-title-wrapper">
+              <h2 class="section-title">Best <span class="highlight">vacation plan</span></h2>
+              <p class="section-subtitle">
+                Plan your perfect vacation with our travel agency. Choose among hundreds of all-inclusive offers!
+              </p>
+            </div>
+            <div class="vacation-decor">
+              <img src="assets/palm-icon.png" alt="Palm tree decoration icon" />
+            </div>
+            <div class="slider-controls header-controls">
+              <button class="btn-control prev" aria-label="Previous Plan">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="19" y1="12" x2="5" y2="12"></line>
+                  <polyline points="12 19 5 12 12 5"></polyline>
+                </svg>
+              </button>
+              <button class="btn-control next active" aria-label="Next Plan">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </button>
+            </div>
+          </div>
+
+          <div class="vacation-grid">
+            <!-- Rome Card -->
+            <div class="vacation-card">
+              <div class="vacation-img-wrapper">
+                <img src="images/Rome.jpg" alt="Colosseum in Rome, Italy" />
+              </div>
+              <div class="vacation-content">
+                <div class="vacation-meta">
+                  <h3 class="vacation-name">Rome, Italy</h3>
+                  <span class="vacation-price">$5.42k</span>
+                </div>
+                <div class="vacation-details">
+                  <div class="vacation-duration">
+                    <svg class="nav-arrow-icon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <polygon points="3 11 22 2 13 21 11 13 3 11"></polygon>
+                    </svg>
+                    <span>10 Days Trip</span>
+                  </div>
+                  <div class="vacation-rating">
+                    <svg class="star-icon" xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 16 15" fill="none">
+                      <path d="M8 0L9.79611 5.52786H15.6085L10.9062 8.94427L12.7023 14.4721L8 11.0557L3.29772 14.4721L5.09383 8.94427L0.391548 5.52786H6.20389L8 0Z" fill="#FFC107"/>
+                    </svg>
+                    <span>4.8</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- London Card -->
+            <div class="vacation-card">
+              <div class="vacation-img-wrapper">
+                <img src="images/London.png" alt="Tower Bridge in London, UK" />
+              </div>
+              <div class="vacation-content">
+                <div class="vacation-meta">
+                  <h3 class="vacation-name">London, UK</h3>
+                  <span class="vacation-price">$2.42k</span>
+                </div>
+                <div class="vacation-details">
+                  <div class="vacation-duration">
+                    <svg class="nav-arrow-icon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <polygon points="3 11 22 2 13 21 11 13 3 11"></polygon>
+                    </svg>
+                    <span>07 Days Trip</span>
+                  </div>
+                  <div class="vacation-rating">
+                    <svg class="star-icon" xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 16 15" fill="none">
+                      <path d="M8 0L9.79611 5.52786H15.6085L10.9062 8.94427L12.7023 14.4721L8 11.0557L3.29772 14.4721L5.09383 8.94427L0.391548 5.52786H6.20389L8 0Z" fill="#FFC107"/>
+                    </svg>
+                    <span>4.7</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Osaka Card -->
+            <div class="vacation-card">
+              <div class="vacation-img-wrapper">
+                <img src="images/Osaka.png" alt="Osaka Castle pagoda temple, Japan" />
+              </div>
+              <div class="vacation-content">
+                <div class="vacation-meta">
+                  <h3 class="vacation-name">Osaka, Japan</h3>
+                  <span class="vacation-price">$5.42k</span>
+                </div>
+                <div class="vacation-details">
+                  <div class="vacation-duration">
+                    <svg class="nav-arrow-icon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <polygon points="3 11 22 2 13 21 11 13 3 11"></polygon>
+                    </svg>
+                    <span>10 Days Trip</span>
+                  </div>
+                  <div class="vacation-rating">
+                    <svg class="star-icon" xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 16 15" fill="none">
+                      <path d="M8 0L9.79611 5.52786H15.6085L10.9062 8.94427L12.7023 14.4721L8 11.0557L3.29772 14.4721L5.09383 8.94427L0.391548 5.52786H6.20389L8 0Z" fill="#FFC107"/>
+                    </svg>
+                    <span>4.8</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TESTIMONIALS (REVIEWS) SECTION -->
+      <section class="reviews-section">
+        <div class="reviews-container">
+          <div class="reviews-left">
+            <h2 class="section-title">What people say <span class="highlight"><br />about us.</span></h2>
+            <p class="section-subtitle">
+              Our Clients send us bunch of smilies with our services and we love them.
+            </p>
+            <div class="slider-controls">
+              <button class="btn-control prev" aria-label="Previous Review">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="19" y1="12" x2="5" y2="12"></line>
+                  <polyline points="12 19 5 12 12 5"></polyline>
+                </svg>
+              </button>
+              <button class="btn-control next active" aria-label="Next Review">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </button>
+            </div>
+          </div>
+          
+          <div class="reviews-right">
+            <!-- Review image wrapper representing stacked design cards -->
+            <div class="reviews-image-stack">
+              <img src="images/review.png" alt="Reviews and customer rating graphic cards stack" />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- BLOG SECTION -->
+      <section class="blog-section">
+        <div class="blog-container">
+          <div class="blog-header">
+            <h2 class="section-title">Get update with <span class="highlight">latest blog</span></h2>
+          </div>
+          
+          <div class="blog-grid">
+            <!-- Blog 1 -->
+            <article class="blog-card">
+              <div class="blog-img-wrapper">
+                <img src="images/blog01.png" alt="Travel scenery" />
+              </div>
+              <div class="blog-content">
+                <h3 class="blog-card-title">
+                  <a href="#">The Amazing Difference a Year of Travelling.</a>
+                </h3>
+                <p class="blog-date">July 27, 2021</p>
+              </div>
+            </article>
+
+            <!-- Blog 2 -->
+            <article class="blog-card">
+              <div class="blog-img-wrapper">
+                <img src="images/blog02.png" alt="Travel scenery looking into mountains" />
+              </div>
+              <div class="blog-content">
+                <h3 class="blog-card-title">
+                  <a href="#">Travel far enough, you meet yourself.</a>
+                </h3>
+                <p class="blog-date">July 27, 2021</p>
+              </div>
+            </article>
+
+            <!-- Blog 3 -->
+            <article class="blog-card">
+              <div class="blog-img-wrapper">
+                <img src="images/blog03.png" alt="African safari landscape" />
+              </div>
+              <div class="blog-content">
+                <h3 class="blog-card-title">
+                  <a href="#">How to Save Money While Visiting Africa.</a>
+                </h3>
+                <p class="blog-date">July 27, 2021</p>
+              </div>
+            </article>
+
+            <!-- Blog 4 -->
+            <article class="blog-card">
+              <div class="blog-img-wrapper">
+                <img src="images/blog04.png" alt="Coastal highway overlooking the ocean" />
+              </div>
+              <div class="blog-content">
+                <h3 class="blog-card-title">
+                  <a href="#">Reflections on 5 Months of Travel: Time to Hang</a>
+                </h3>
+                <p class="blog-date">July 27, 2021</p>
+              </div>
+            </article>
+          </div>
+
+          <div class="blog-pagination">
+            <span class="dot"></span>
+            <span class="dot active"></span>
+            <span class="dot"></span>
+          </div>
+        </div>
+      </section>
+
+      <!-- NEWSLETTER SECTION -->
+      <section class="newsletter-section">
+        <div class="newsletter-container">
+          <div class="newsletter-box">
+            <!-- Decorative curves and leaf shape in background -->
+            <div class="decor-circle decor-tr"></div>
+            <div class="decor-circle decor-bl"></div>
+            <img class="decor-palm" src="images/palmeras.png" alt="Palm leaf silhouette background detail" />
+
+            <h2 class="newsletter-title">Subscribe and get exclusive deals & offer</h2>
+            <form class="newsletter-form" action="#" method="POST" onsubmit="event.preventDefault();">
+              <div class="input-wrapper">
+                <img class="email-icon" src="images/email.png" alt="Envelope email icon" />
+                <input type="email" class="email-input" placeholder="Enter your mail" required aria-label="Enter your email" />
+              </div>
+              <button type="submit" class="btn-subscribe">Subscribe</button>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER SECTION -->
+    <footer class="footer">
+      <div class="footer-container">
+        <div class="footer-top">
+          <!-- Column 1: Brand Info -->
+          <div class="footer-col brand-col">
+            <div class="logo">
+              <span class="logo-text">Trabook</span>
+              <img class="logo-icon" src="assets/Vector.png" alt="Trabook Logo Icon" />
+            </div>
+            <p class="brand-desc">
+              Book your trip in minute, get full Control for much longer.
+            </p>
+            <div class="social-links">
+              <a href="#" class="social-link" aria-label="Trabook on Facebook">
+                <img src="assets/facebook.png" alt="Facebook Icon" />
+              </a>
+              <a href="#" class="social-link" aria-label="Trabook on Instagram">
+                <img src="assets/instagram.png" alt="Instagram Icon" />
+              </a>
+              <a href="#" class="social-link" aria-label="Trabook on X (Twitter)">
+                <img src="assets/X-Social-page.png" alt="X/Twitter Icon" />
+              </a>
+            </div>
+          </div>
+
+          <!-- Column 2: Company -->
+          <div class="footer-col links-col">
+            <h4 class="footer-col-title">Company</h4>
+            <ul class="footer-links">
+              <li><a href="#" class="footer-link">About</a></li>
+              <li><a href="#" class="footer-link">Careers</a></li>
+              <li><a href="#" class="footer-link">Logistic</a></li>
+              <li><a href="#" class="footer-link">Privacy & Policy</a></li>
+            </ul>
+          </div>
+
+          <!-- Column 3: Contact -->
+          <div class="footer-col links-col">
+            <h4 class="footer-col-title">Contact</h4>
+            <ul class="footer-links">
+              <li><a href="#" class="footer-link">Help/FAQ</a></li>
+              <li><a href="#" class="footer-link">Press</a></li>
+              <li><a href="#" class="footer-link">Affilates</a></li>
+            </ul>
+          </div>
+
+          <!-- Column 4: More -->
+          <div class="footer-col links-col">
+            <h4 class="footer-col-title">More</h4>
+            <ul class="footer-links">
+              <li><a href="#" class="footer-link">Press Centre</a></li>
+              <li><a href="#" class="footer-link">Our Blog</a></li>
+              <li><a href="#" class="footer-link">Low fare tips</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <hr class="footer-divider" />
+
+        <div class="footer-bottom">
+          <p class="copyright">Copyright, Trabook 2022. All rights reserved.</p>
+          <a href="#" class="terms-link">Terms & Conditions</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
